@@ -20,7 +20,7 @@ def get_note_ids_by_tag(tag_name):
         "action": "findNotes",
         "version": 6,
         "params": {
-            "query": f"tag:{tag_name}"
+            "query": f"{tag_name}"
         }
     }
     
@@ -57,7 +57,7 @@ def file_save_nids(note_ids,tag):
 
 def main():
     # Change this to your tag name
-    tag = "#Joey::B3::W5::corecase2"
+    tag = "tag:#Joey::B7::W1::growth\_hormone"
     
     note_ids = get_note_ids_by_tag(tag.strip())
     
